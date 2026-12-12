@@ -3,13 +3,13 @@ setupVersion: 3
 modelRoles:
   default: anthropic/claude-opus-5-5:med
   smol: openai-codex/gpt-6.2-sol:med
-  slow: openai-codex/gpt-6.2-astra:max
-  vision: openai-codex/gpt-6.2-astra
-  plan: openai-codex/gpt-6.2-astra
-  designer: openai-codex/gpt-6.2-astra
+  slow: openai-codex/gpt-6.3-astra:max
+  vision: openai-codex/gpt-6.3-astra
+  plan: openai-codex/gpt-6.3-astra
+  designer: openai-codex/gpt-6.3-astra
   commit: openai-codex/gpt-6.1-terra
   task: anthropic/claude-opus-5-5
-  advisor: openai-codex/gpt-6.2-astra:max
+  advisor: openai-codex/gpt-6.3-astra:max
   tiny: openai-codex/codex-auto-review
 browser:
   headless: true
