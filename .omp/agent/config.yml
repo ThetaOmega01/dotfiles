@@ -33,7 +33,6 @@ task:
   eager: default
   batch: true
   softRequestBudget: 200
-  maxEffort: xhigh
 edit:
   autoRepair:
     enabled: true
