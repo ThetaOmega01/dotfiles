@@ -11,7 +11,7 @@ modelRoles:
   task: anthropic/claude-opus-5-5
   advisor: openai-codex/gpt-6.3-astra:max
   tiny: openai-codex/codex-auto-review
-  judge: openrouter/microsoft/microsoft-decision-1.1
+  judge: azure/Decision-1.1
 browser:
   headless: true
   relay: true
